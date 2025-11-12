@@ -7,13 +7,13 @@ I'm Bruno Rafael, a Brazilian Senior Software Engineer.
 👨‍💻 Working on the development of mobile applications for Goodyear in Brazil using React Native, TypeScript, Zustand, Jest, and modern mobile development practices.
 
 ## Skills
-👨‍💻 Languages: TypeScript, JavaScript 
-⚙️ Frontend: React, React Native, Next.js, Apollo Client, Relay 
-🚀 Backend: Node.js, GraphQL 
-👁️ Styling: LESS, SASS, Styled-Components, Tailwind, Chakra UI 
-💽 Databases: SQL (PostgreSQL), NoSQL (MongoDB, Supabase) 
-🧪 Testing: Jest, React Testing Library, Vitest 
-☁️ DevOps/Cloud: Docker, Kubernetes, AWS, Azure 
+👨‍💻 Languages: TypeScript, JavaScript <br>
+⚙️ Frontend: React, React Native, Next.js, Apollo Client, Relay <br>
+🚀 Backend: Node.js, GraphQL <br>
+👁️ Styling: LESS, SASS, Styled-Components, Tailwind, Chakra UI <br>
+💽 Databases: SQL (PostgreSQL), NoSQL (MongoDB, Supabase) <br>
+🧪 Testing: Jest, React Testing Library, Vitest <br>
+☁️ DevOps/Cloud: Docker, Kubernetes, AWS, Azure <br>
 🔗 Web3: Wallet integration, Smart Contract
 
 ## Contact
